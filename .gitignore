@@ -1,4 +1,7 @@
 *.exe
 *.o
 *.dat
+*.bat
 data/
+docs/
+report/
